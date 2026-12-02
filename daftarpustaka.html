@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <title>Daftar Pustaka</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+
+<div class="header">
+            <img src="headernadine.jpeg" alt="Header">
+</div>
+
+<nav class="navbar">
+            <ul>
+            <li class="dropdown"> <a href="index.html" class="dropbtn">
+            <p class="navtitle"> Homepage </p> </a>
+            </li>
+
+            <li class="dropdown"> <a href="sdgs.html" class="dropbtn">
+            <p class="navtitle"> SDGs </p> </a>
+                <div class="dropdown-content">
+                    <a href="#tantangan"> 
+                    <p class="navtitle"> Tantangan </p> </a>
+                    <a href="#bentukkerjasama">
+                    <p class="navtitle"> Bentuk Kerjasama </p> </a>
+                    <a href="#peranmasyarakat">
+                    <p class="navtitle"> Peran Masyarakat </p> </a>
+                </div>
+            </li>
+
+            
+
+
+            <li class="dropdown"> <a href="ips.html">
+            <p class="navtitle"> Ilmu Pengetahuan Sosial </p> </a>
+            </li>
+
+            <li class="dropdown"> <a href="tentangkami.html">
+            <p class="navtitle"> Tentang Saya </p> </a>
+            </li>
+
+            <li class="dropdown"> <a href="daftarpustaka.html">
+            <p class="navtitle"> Daftar Pustaka </p> </a>
+            </li>
+
+            <li class="dropdown"> <a href="IX-5_23_Nadine_LKPD_PPKn.pdf">
+            <p class="navtitle"> Laporan Informasi </p> </a>
+            </li>
+            </ul>
+            
+        </nav>
+
+
+
+  
+  <style>
+
+    .header{
+  display: flex;
+  align-items: center; 
+    }
+
+    .header img {   
+  display: block;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @font-face {
+    font-family: "garet";
+    src: url(garet/Garet-Book.otf);
+}
+
+    body {
+      background-image: url(https://wallpapers.com/images/hd/adventure-time-finn-and-jake-at-sunset-sawk4juyb2wfpffb.jpg);
+      background-attachment:fixed;
+      background-size: cover;
+      background-position: center;
+      overflow-x: hidden
+    }
+
+    ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgba(78, 113, 239, 0);
+}
+
+li{
+    float: left;
+}
+
+li a, .dropbtn{
+    display: inline-block;
+    color: brown;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover,.dropdown:hover .dropbtn{
+    background-color: rgba(245, 245, 220, 0);
+}
+
+li.dropdown{
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: rgba(61, 143, 225, 0.016);
+    min-width: 160px;
+    z-index: 1;
+}
+
+.dropdown-content a{
+    color: brown;
+    padding: 5px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover{
+    background-color: rgba(245, 245, 220, 0.005);
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.navbar {
+  width: auto;
+  background-color: #3555c000; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  padding: 2px 0;
+  margin: 0;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+p.navtitle{
+  box-shadow: 12px 3px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 30px;
+  font-family: "garet";
+
+}
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    
+    .page-title {
+      font-family: "garet";
+      font-size: 2.5rem;
+      text-align: center;
+      color: #fcfbfb;
+      margin-bottom: 40px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    }
+
+    
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    
+    .card {
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    
+    .icon-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #e2e8f8;
+      margin-bottom: 20px;
+    }
+
+    
+    .card-title {
+      font-family: "garet";
+      font-size: 1.45rem;
+      color: #362f4b;
+      margin-bottom: 16px;
+    }
+
+    
+    .url-box {
+      width: 100%;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: #4b5563;
+      text-decoration: none;
+      margin-bottom: 16px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .url-box:hover {
+      border-color: #6366f1;
+      background-color: #f9fafb;
+    }
+
+    
+    .meta-tag {
+      background-color: #f3f1ed;
+      color: #7c746c;
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    
+    @media (max-width: 768px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<body>
+
+  <div class="container">
+    <h1 class="page-title">Daftar Pustaka</h1>
+
+    <div class="card-grid">
+      
+      
+      <div class="card">
+        <div class="icon-circle"></div>
+        <h2 class="card-title"> New bilateral partnership between Indonesia and Norway </h2>
+        <a href="https://www.regjeringen.no/en/whats-new/new-bilateral-partnership-between-indonesia-and-norway/id2927187/" target="_blank" class="url-box">https://www.regjeringen..</a>
+        <span class="meta-tag"> Diakses pada 19 November, Pukul 7:46 WIB</span>
+      </div>
+
+      
+      <div class="card">
+        <div class="icon-circle"></div>
+        <h2 class="card-title"> Media Release of 17th ASEAN Ministerial Meeting on the Environment and 18th Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution </h2>
+        <a href="https://asean.org/media-release-of-17th-asean-ministerial-meeting-on-the-environment-and-18th-meeting-of-the-conference-of-the-parties-to-the-asean-agreement-on-transboundary-haze-pollution" target="_blank" class="url-box"> https://asean.org/media..</a>
+        <span class="meta-tag">Diakses pada 19 November, Pukul 10:46 WIB</span>
+      </div>
+
+      
+      <div class="card">
+        <div class="icon-circle"></div>
+        <h2 class="card-title"> JETP Joint Statement</h2>
+        <a href="https://jetp.id/about/jetp-joint-statement" target="_blank" class="url-box">https://jetp.id..</a>
+        <span class="meta-tag">Diakses pada 19 November, Pukul 10:50 WIB</span>
+      </div>
+
+      
+      <div class="card">
+        <div class="icon-circle"></div>
+        <h2 class="card-title"> United Nations Climate Change </h2>
+        <a href="https://unfccc.int/node/61083" target="_blank" class="url-box">https://unfccc..</a>
+        <span class="meta-tag">Diakses pada 19 November, Pukul 10:20 WIB</span>
+      </div>
+
+      <div class="card">
+        <div class="icon-circle"></div>
+        <h2 class="card-title"> Transisi Energi Listrik di RI dan Batas Pemanasan Global Dibahas di G20 </h2>
+        <a href="https://news.detik.com/berita/d-6408426/transisi-energi-listrik-di-ri-dan-batas-pemanasan-global-dibahas-di-g20" target="_blank" class="url-box"> https://news.detik.com/berita..</a>
+        <span class="meta-tag"> Diakses pada 20 November, Pukul 05:30 WIB</span>
+      </div>
+
+      <div class="card">
+        <div class="icon-circle"></div>
+        <h2 class="card-title"> Sustainable Development Goals (SDGs) </h2>
+        <a href="https://law.ui.ac.id/sustainable-development-goals-sdgs/" target="_blank" class="url-box"> https://news.detik.com/berita..</a>
+        <span class="meta-tag"> Diakses pada 20 November, Pukul 07:20 WIB</span>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

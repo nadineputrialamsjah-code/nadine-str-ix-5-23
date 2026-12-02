@@ -1,0 +1,353 @@
+.header{
+  display: flex;
+  align-items: center; 
+}
+
+.header img {   
+  display: block;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: "garet";
+    src: url(garet/Garet-Book.otf);
+}
+
+
+body{
+    background-image: url(https://external-preview.redd.it/heres-a-ton-of-adventure-time-wallpapers-ive-collected-over-v0-q6q6bQNsnTjleKqCCwQNXagSGdQAUxqlfO1yNQ_HGEg.jpeg?auto=webp&s=0d30dd1c28054f528edb1d270734aa8b31ea2dd1);
+    background-attachment:fixed;
+    background-size: cover;
+    background-position: center;
+    overflow-x: hidden
+}
+
+
+
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgba(78, 113, 239, 0);
+}
+
+li{
+    float: left;
+}
+
+li a, .dropbtn{
+    display: inline-block;
+    color: brown;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover,.dropdown:hover .dropbtn{
+    background-color: rgba(245, 245, 220, 0);
+}
+
+li.dropdown{
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: rgba(61, 143, 225, 0.016);
+    min-width: 160px;
+    z-index: 1;
+}
+
+.dropdown-content a{
+    color: brown;
+    padding: 5px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover{
+    background-color: rgba(245, 245, 220, 0.005);
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.navbar {
+  width: auto;
+  background-color: #3555c000; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  padding: 2px 0;
+  margin: 0;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+p.navtitle{
+  box-shadow: 12px 3px;
+}
+
+h1{
+  text-align: center;
+}
+
+div.biodata{
+    margin: 30px auto;
+    width: 90%;
+    background-color: rgba(88, 255, 238, 0.655);
+    color: rgb(67, 85, 115);
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+p.tekspembuka{
+    text-align: justify;
+    line-height: 25px;
+    padding: 30px;
+}
+
+div.title{
+    color: rgb(22, 86, 33);
+    font-family: "garet";
+    border-left:15px solid rgb(8, 173, 85);
+    border-radius: 30px;
+}
+
+
+
+div.foto{
+    position:relative;
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid rgb(255, 255, 255);
+}
+
+div.foto img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+
+
+
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(99, 102, 241, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+}
+
+div.box2{
+  text-align: center;
+}
+
+div.galeritujuan{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px;
+    text-align: center;
+}
+
+div.galeritujuan img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 20px;
+    border: 3px solid rgb(85, 219, 219);
+}
+
+
+
+div.programsdgs{
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    padding: 40px;
+    text-align: center;
+}
+
+
+
+div.programsdgs img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 20px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+
+
+
+div.box2image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: all 0.5s ease;
+}
+
+
+
+div.box2image::before {
+  transform: rotate(-45deg);
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+
+div.box2image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgb(255, 230, 141);
+}
+
+div.box2image:hover::before {
+  opacity: 1;
+  transform: rotate(-45deg) translateY(100%);
+}
+
+div.titleprogram{
+  background-color: rgb(5, 107, 217);
+  padding: 20px;
+  width: 30%;
+  margin: auto;
+  color: aliceblue;
+}
+
+
+div.titleprogram{
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+div.titleprogram:hover {
+  transform: translateY(-8px);
+}
+
+div.titleprogram h1{
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  font-family: "garet";
+}
+
+div.titleprogram h1:hover{
+  transform: scale(1.05);
+  -webkit-animation: glow 1s ease-in-out infinite alternate;
+  -moz-animation: glow 1s ease-in-out infinite alternate;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #f4c320, 0 0 40px #f4f745, 0 0 50px #d3b127, 0 0 60px #ff983e, 0 0 70px #e8db52;
+  }
+  to {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #f4c320, 0 0 40px #f4f745, 0 0 50px #d3b127, 0 0 60px #ff983e, 0 0 70px #e8db52;
+  }
+}
+
+div.titleprogram2{
+  background-color: rgb(36, 154, 51);
+  padding: 20px;
+  width: 50%;
+  margin: auto;
+  color: aliceblue;
+}
+
+
+div.titleprogram2{
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+div.titleprogram2:hover {
+  transform: translateY(-8px);
+}
+
+div.titleprogram2 h1{
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  font-family: "garet";
+}
+
+div.titleprogram2 h1:hover{
+  transform: scale(1.05);
+  -webkit-animation: glow 1s ease-in-out infinite alternate;
+  -moz-animation: glow 1s ease-in-out infinite alternate;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #f4c320, 0 0 40px #f4f745, 0 0 50px #d3b127, 0 0 60px #ff983e, 0 0 70px #e8db52;
+  }
+  to {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #f4c320, 0 0 40px #f4f745, 0 0 50px #d3b127, 0 0 60px #ff983e, 0 0 70px #e8db52;
+  }
+}
+
+p{
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+p:hover {
+  transform: translateY(-8px);
+}
+
+p.titleberanda{
+    font-size: 40px;
+    margin-top: 30px;
+    font-family: "garet";
+    background-color: #ff983e00;
+    color: white;
+}
+
+p{
+  background-color: white;
+  padding: 15px;
+  border-radius: 30px;
+  font-family: "garet";
+}
+
+p.paragrafpengertiansdgs1{
+    font-size: 25px;
+    text-align: justify;
+    text-indent: 50px;
+    font-family: "garet";
+    background-color: aliceblue;
+    padding: 30px;
+}
+
+p.footer{
+  font-family: "garet";
+  text-align:center;
+  background-color: white;
+  border-radius: 30px;
+  padding: 25px;
+}
+
+
+
